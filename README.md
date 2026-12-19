@@ -1,4 +1,4 @@
-# Soil_moisture_and_H2_dynamics_in_heterogeneous_soils
+# Soil moisture and H2 dynamics in heterogeneous soils
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
 
