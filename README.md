@@ -10,7 +10,8 @@ This repository contains the Python code (Jupyter Notebook) used to perform the 
 > **Nesta et al. (2027)** *Combined impacts of soil heterogeneity and rainfall stochasticity on atmospheric hydrogen consumption*. Environmental Research Letters. (Link/DOI dell'articolo quando disponibile)
 
 ## Overview
-Breve paragrafo (3-4 righe) che descrive cosa fa il codice: quale modello/metodo implementa, quali simulazioni esegue e cosa produce in output.
+The code implements the model framework developed in the paper Nesta et al. 2027, whose aim is to study the soil moisture and soil hydrogen dynamics in horizontally-extended spatial domains. The model contains stochasticity related to the representation of rainfall events; therefore, each run produces slightly different but statistically consistent results. All figures discussed in the paper and its associated Supplementary Information file can be reproduced using this code.
+
 
 *Note: No external datasets are required to run this code; all inputs/parameters are defined directly inside the notebook.*
 
