@@ -1,6 +1,6 @@
 # Soil moisture and hydrogen dynamics in horizontally-heterogeneous soils
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+[![DOI](https://zenodo.org/badge/github/1503060440.svg)](https://doi.org/10.5281/zenodo.25419466)
 
 This repository contains the Python code (Jupyter Notebook) used to perform the simulations and generate the results presented in the paper:
 
