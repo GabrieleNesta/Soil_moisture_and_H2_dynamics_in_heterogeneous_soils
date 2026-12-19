@@ -1,7 +1,4 @@
 # Soil_moisture_and_H2_dynamics_in_heterogeneous_soils
-Python code for the simulations in the paper "Combined impacts of soil heterogeneity and rainfall stochasticity on atmospheric hydrogen consumption" 
-
-# Combined impacts of soil heterogeneity and rainfall stochasticity on atmospheric hydrogen consumption
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
 
